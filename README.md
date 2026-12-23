@@ -5,7 +5,7 @@ Quatro programas de terminal propostos no módulo final do curso **Fundamentos d
 | Programa | O que faz | Melhoria incluída | Conceitos |
 |---|---|---|---|
 | [`projeto1_idade.py`](projeto1_idade.py) | Diz se a pessoa é maior ou menor de idade | Considera o dia e o mês do aniversário e pergunta de novo se a resposta não servir | datas, `if` / `else`, função, `try` / `except` |
-| [`projeto2_adivinhe.py`](projeto2_adivinhe.py) | Sorteia um número de 0 a 50 e conta as tentativas | Avisa se o palpite está perto ou longe | `random`, `while`, contador |
+| [`projeto2_adivinhe.py`](projeto2_adivinhe.py) | Sorteia um número de 0 a 50 e conta as tentativas | Avisa se o palpite está perto ou longe e pergunta de novo se a resposta não servir | `random`, `while`, contador, função, `try` / `except` |
 | [`projeto3_palavra.py`](projeto3_palavra.py) | Mostra a palavra com uma letra maiúscula por vez | | `for`, fatiamento de texto |
 | [`projeto4_velha.py`](projeto4_velha.py) | Jogo da velha para dois jogadores | Descobre quem ganhou e recusa casa ocupada | listas, funções |
 
@@ -34,8 +34,8 @@ ararA
 
 ## Limites conhecidos
 
-- O programa 2 espera números. Se a pessoa digitar uma letra, ele para com erro. O programa 1 já trata isso com `try` / `except`, e levar a correção para o 2 é o próximo passo do estudo.
 - O programa 1 confere dia, mês e ano separados, então ainda aceita datas que não existem, como 31 de fevereiro.
+- A função `perguntar_numero` está repetida nos programas 1 e 2, para cada arquivo rodar sozinho. O próximo passo do estudo é colocar ela num arquivo só e importar.
 
 ## Sobre
 
