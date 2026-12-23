@@ -4,7 +4,7 @@ Quatro programas de terminal propostos no módulo final do curso **Fundamentos d
 
 | Programa | O que faz | Melhoria incluída | Conceitos |
 |---|---|---|---|
-| [`projeto1_idade.py`](projeto1_idade.py) | Diz se a pessoa é maior ou menor de idade | Considera o dia e o mês do aniversário | `input`, `int`, datas, `if` / `else` |
+| [`projeto1_idade.py`](projeto1_idade.py) | Diz se a pessoa é maior ou menor de idade | Considera o dia e o mês do aniversário e pergunta de novo se a resposta não servir | datas, `if` / `else`, função, `try` / `except` |
 | [`projeto2_adivinhe.py`](projeto2_adivinhe.py) | Sorteia um número de 0 a 50 e conta as tentativas | Avisa se o palpite está perto ou longe | `random`, `while`, contador |
 | [`projeto3_palavra.py`](projeto3_palavra.py) | Mostra a palavra com uma letra maiúscula por vez | | `for`, fatiamento de texto |
 | [`projeto4_velha.py`](projeto4_velha.py) | Jogo da velha para dois jogadores | Descobre quem ganhou e recusa casa ocupada | listas, funções |
@@ -34,7 +34,8 @@ ararA
 
 ## Limites conhecidos
 
-Os programas 1 e 2 esperam números. Se a pessoa digitar uma letra, eles param com erro. Tratar isso com `try` / `except` é o próximo passo do estudo.
+- O programa 2 espera números. Se a pessoa digitar uma letra, ele para com erro. O programa 1 já trata isso com `try` / `except`, e levar a correção para o 2 é o próximo passo do estudo.
+- O programa 1 confere dia, mês e ano separados, então ainda aceita datas que não existem, como 31 de fevereiro.
 
 ## Sobre
 
